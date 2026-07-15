@@ -1,0 +1,43 @@
+{
+  "_comment": "Cross-System Copy-Paste Transfer Configuration Template",
+  "_comment_2": "Copy this file, rename to config.json, and fill in your values.",
+
+  "headless": false,
+  "slow_mo_ms": 100,
+  "delay_between_rows_ms": 500,
+  "retry_count": 2,
+  "screenshot_on_error": true,
+  "output_dir": "./output",
+  "log_file": "transfer.log",
+
+  "total_rows": 100,
+
+  "system_a": {
+    "url": "https://system-a.example.com/data-list",
+    "cookies": "session_id=abc123; token=xyz789",
+    "row_selector": "table tbody tr",
+    "cell_selector": "td:nth-child(2)",
+    "wait_selector": "table tbody tr",
+    "wait_timeout_ms": 30000,
+    "click_row_before_copy": false,
+    "click_wait_ms": 500,
+    "extra_wait_ms": 0,
+    "viewport": { "width": 1280, "height": 720 }
+  },
+
+  "system_b": {
+    "url": "https://system-b.example.com/input-form",
+    "cookies": "session_id=def456; token=uvw012",
+    "row_selector": "table tbody tr",
+    "input_selector": "td:nth-child(3) input",
+    "wait_selector": "table tbody tr",
+    "wait_timeout_ms": 30000,
+    "click_row_before_paste": false,
+    "click_wait_ms": 500,
+    "paste_method": "fill",
+    "submit_selector": null,
+    "submit_wait_ms": 1000,
+    "extra_wait_ms": 0,
+    "viewport": { "width": 1280, "height": 720 }
+  }
+}
